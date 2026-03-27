@@ -1,0 +1,10 @@
+src/**
+mcp-server/src/**
+mcp-server/node_modules/**
+node_modules/**
+*.ts
+!dist/**/*.js
+!mcp-server/dist/**/*.js
+tsconfig.json
+mcp-server/tsconfig.json
+.git/**

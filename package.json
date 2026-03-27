@@ -1,0 +1,38 @@
+{
+  "name": "keploy-mcp-auth-demo",
+  "displayName": "Keploy MCP Auth Demo",
+  "description": "POC: Pass VS Code auth tokens to an MCP server",
+  "version": "0.0.1",
+  "publisher": "keploy",
+  "engines": {
+    "vscode": "^1.99.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "extensionDependencies": [
+    "vscode.github-authentication"
+  ],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "keploy-mcp-auth",
+        "label": "Keploy Auth Demo"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p . && cd mcp-server && npm run build",
+    "watch": "tsc -p . --watch",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "@types/vscode": "^1.99.0",
+    "typescript": "^5.5.0"
+  }
+}
